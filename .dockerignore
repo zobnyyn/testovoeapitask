@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env.example
+.editorconfig
+/node_modules
+/vendor
+.DS_Store
+*.pem
+.env.*.local
+storage/mysql/
+
